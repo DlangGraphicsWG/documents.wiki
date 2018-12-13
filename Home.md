@@ -7,7 +7,7 @@
 - whether the Image abstraction have a runtime interface
 - whether the Image abstraction is a range-like concept
 - whether the Image abstraction is 2D or N-dimensional
-- whether there can be an additional IAllocator in 
+- whether there can be an additional IAllocator in Image loaders for temporary buffers, used for decoding
 - who owns the Image abstraction itself (GC, RC, scoped ownership)
 - whether Image loaders should have short-paths for dimensions
 - how animated Image would be represented
