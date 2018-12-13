@@ -1,4 +1,4 @@
-**Current disagreements**
+**Current disagreements** _If you need ideas for proposals._
 
 Image abstraction:
 - TBD: what is a Color, the "pixel" type of an Image
