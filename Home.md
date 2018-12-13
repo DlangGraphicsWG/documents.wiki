@@ -1,7 +1,8 @@
 **Current disagreements**
 
 Image abstraction:
-- TBD: what is a Color, the template argument to an Image
+- TBD: what is a Color, the "pixel" type of an Image
+   * and whether it's a compile-time or runtime thing
 - whether there should be several different Color format and type
    * and what they would be
 - whether the Image abstraction have a runtime interface
