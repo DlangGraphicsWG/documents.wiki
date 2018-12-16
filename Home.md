@@ -16,3 +16,5 @@ Image loaders:
 - how much Image loader are supposed to convert from one Color format to another
 - whether Image loaders should have short-paths for getting image dimensions
 - whether/how Image loaders should have short-paths for progressive downsampled images
+- error codes vs exceptions for various components
+- a 2-layer architecture for image loading
