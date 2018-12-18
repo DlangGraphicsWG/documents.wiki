@@ -16,6 +16,7 @@ Image abstraction:
 
 Image loaders:
 - how much Image loader are supposed to convert from one Color format to another
+- what happens when loading something with another colorspace as sRGB? should it auto-convert?
 - whether Image loaders should have short-paths for getting image dimensions
 - whether/how Image loaders should have short-paths for progressive downsampled images
 - a 2-layer architecture for image loading
