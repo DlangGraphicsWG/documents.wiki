@@ -8,7 +8,7 @@ Image abstraction:
    * and whether it's a compile-time or runtime thing
 - whether there should be several different Color format and type
    * and what they would be
-- whether the Image abstraction is 2D or N-dimensional
+- whether the Image abstraction is 2D (N = 2), 3D-or-less (N <= 3) or N-dimensional (any N)
 - whether there can be an additional IAllocator in Image loaders for temporary buffers, used for decoding
 - what exactly owns IAllocator
 - who owns the Image abstraction itself (GC, RC, scoped ownership)
