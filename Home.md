@@ -1,4 +1,4 @@
-Important: a lot of (non-binding) discussion is happening on the D Discord Server: https://github.com/DlangGraphicsWG
+Important: a lot of (non-binding) discussion is happening on the D Discord Server: https://discord.gg/fUHy4s
 
 
 **Current disagreements** _If you need ideas for proposals._
