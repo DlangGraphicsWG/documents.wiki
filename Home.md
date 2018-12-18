@@ -1,3 +1,6 @@
+Important: a lot of discussion is happening on the D Discord Server: https://github.com/DlangGraphicsWG
+
+
 **Current disagreements** _If you need ideas for proposals._
 
 
