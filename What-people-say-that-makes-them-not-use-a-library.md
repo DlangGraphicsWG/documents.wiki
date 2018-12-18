@@ -1,0 +1,15 @@
+Adoption (and contributor adoption) is important for longevity. 
+
+What makes people adopt or contribute?
+What scares them away?
+
+Reasons advanced not to use an UI library:
+- too complicated to extend
+- too complex
+- look ugly but are shitty to customize
+- discontinued, abandoned, unsupported
+- based on some other libraries (complicated dependency stuff, -> e.g. bindings)
+
+Reasons advanced not to contribute to a library:
+- no clear project goals or structure what is being worked on by who
+- project comes up with some custom fancy coding style that makes dfmt unusable and scares away contributors
