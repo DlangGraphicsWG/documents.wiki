@@ -26,5 +26,5 @@ Image loaders:
 - what meta-data is accessible in the outer layer
 
 **Solved disagreements:**
-+ whether the Image abstraction have a runtime interface => https://github.com/DlangGraphicsWG/documents/pull/3
++ whether the Image abstraction has a runtime interface => https://github.com/DlangGraphicsWG/documents/pull/3
 + whether the Image abstraction is a range-like concept => https://github.com/DlangGraphicsWG/documents/pull/3
