@@ -34,3 +34,11 @@ control over memory usage,
 manual MM / or if GC dont want tons of garbage created when loading
 cross platform windowing
 ```
+
+WebFreak:
+```
+it should be fast
+I want to use it fast
+fast code, fast
+so both low level and high level use cases
+```
