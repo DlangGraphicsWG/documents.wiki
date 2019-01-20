@@ -3,3 +3,8 @@ p0nce said:
 "The reasons that will make me interested in the end are cold and mechanical: is it maintained? does it load image files (progressive JPEG and normal PNGs)? quickliest? usable without runtime?"
 "I tend to reject libraries that aren't on DUB, that impose bizarre flags, that don't work on the 3 desktop OSes, or seem to expand important energy on trivialities or strange wrappers. Preference for a few larger files."
 ```
+
+Manu:
+```
+ I have no motivation to write code that I can't use in my own projects. (Dreamcast game)
+```
