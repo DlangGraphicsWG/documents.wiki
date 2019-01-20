@@ -26,3 +26,11 @@ I don't know exactly but if it doesn't suck chances are I'm gonna use it
 because pretty much anything I used I wasn't pleased with
 (in D)
 ```
+
+cerjones:
+```
+image loading
+control over memory usage, 
+manual MM / or if GC dont want tons of garbage created when loading
+cross platform windowing
+```
