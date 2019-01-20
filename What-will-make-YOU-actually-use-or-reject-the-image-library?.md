@@ -21,6 +21,9 @@ Manu:
 
 NX1337:
 ```
+I will say that I have no interest in an image library, but it's good to have one integrated with the GUI lib
+```
+```
 integrity
 I don't know exactly but if it doesn't suck chances are I'm gonna use it
 because pretty much anything I used I wasn't pleased with
