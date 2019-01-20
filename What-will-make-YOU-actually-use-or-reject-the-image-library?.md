@@ -46,3 +46,16 @@ I want to use it fast
 fast code, fast
 so both low level and high level use cases
 ```
+
+0xEAB
+```
+> What will make YOU actually use or reject the _image_ library?
+use:
+ - easily understandable API
+ - usable as blackbox (without having to understand details what's going on underneath
+ - docs that don't assume I already know what's going on
+reject:
+ - not available on DUB, or DUB support being treated as an orphan
+ - hard to get working with existing misc graphics libraries (in terms of what it takes to write an adapter - while acknowledging that the image library is some kind of core of them)
+ - MIT license or similar or more demanding - if not for a good reason (the image library shouldn't bloat the credits section imho (that I don't even would want to create for smaller apps))
+```
