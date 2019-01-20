@@ -8,6 +8,9 @@ Manu:
 ```
  I have no motivation to write code that I can't use in my own projects. (numerous, including Dreamcast game)
 ```
+```
+for me: must support a @nogc path with concern for allocation (which is inline with modern phobos; a la std.experimental.allocator), must be relatively small binary (pay as you go), GUI rendering at least as efficient as ImGui.
+```
 
 NX1337:
 ```
