@@ -12,8 +12,11 @@ Manu:
 - must support a @nogc path with concern for allocation (which is inline with modern phobos; a la std.experimental.allocator)
 - must be relatively small binary (pay as you go)
 - GUI rendering at least as efficient as ImGui
-- must have swappable rendering backend (ie, backend abstraction)
+- must have swappable rendering backend (ie, backend abstraction, which we've discussed quite thoroughly)
 - must load common useful formats
+- should care about compile times
+- should care about memory consumption
+- nice to have great runtime perf
 ```
 
 NX1337:
