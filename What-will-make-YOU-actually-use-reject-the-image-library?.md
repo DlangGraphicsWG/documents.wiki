@@ -6,7 +6,7 @@ p0nce said:
 
 Manu:
 ```
- I have no motivation to write code that I can't use in my own projects. (Dreamcast game)
+ I have no motivation to write code that I can't use in my own projects. (numerous, including Dreamcast game)
 ```
 
 NX1337:
