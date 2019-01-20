@@ -17,6 +17,7 @@ Manu:
 - should care about compile times
 - should care about memory consumption
 - nice to have great runtime perf
+- very-nice to have an attractive/modern UI look/feel that runs at refresh rate, rather than like a sloth (ie, electron)
 ```
 
 NX1337:
