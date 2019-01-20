@@ -8,3 +8,11 @@ Manu:
 ```
  I have no motivation to write code that I can't use in my own projects. (Dreamcast game)
 ```
+
+NX1337:
+```
+integrity
+I don't know exactly but if it doesn't suck chances are I'm gonna use it
+because pretty much anything I used I wasn't pleased with
+(in D)
+```
